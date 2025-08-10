@@ -3,16 +3,15 @@ void main() {
   int somme = 0;
 
   for (var nombre in nombres) {
-    // Test multiple de 3
+
     if (nombre % 3 == 0) {
       print("$nombre est Multiple de 3");
     } else {
       print("$nombre n'est pas Multiple de 3");
     }
 
-    // Switch pour niveau
     switch (true) {
-      case (nombre < 15):
+      case (nombre <= 15):
         print("→ Faible");
         break;
       case (nombre >= 15 && nombre <= 25):
@@ -22,7 +21,6 @@ void main() {
         print("→ Élevé");
     }
 
-    // Ajout à la somme si multiple de 3 et > 15
     if (nombre % 3 == 0 && nombre > 15) {
       somme += nombre;
     }
